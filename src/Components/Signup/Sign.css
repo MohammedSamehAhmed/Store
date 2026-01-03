@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  sans-serif;
+}
+.sign{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    height: 38px;
+    
+}
+.sign p{
+font-weight: 400;
+}
+.sign span{
+font-weight: 600;
+text-decoration: underline;
+}
+@media screen and (max-width: 640px) {
+    .sign p{
+    font-weight: 400;
+    font-size: 12px;
+}
+    .sign span{
+    font-weight: 600;
+    font-size: 12px;
+    text-decoration: underline;
+}
+}

@@ -1,0 +1,188 @@
+.item-container{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px 0px;
+    max-height: 560px;
+}
+.item-img{
+    max-width: 444px;
+    height: 100%;
+    border-radius: 20px !important;
+    object-fit: contain;
+
+}
+.item-details{
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    gap: 20px;
+}
+.item-details h2{
+    font-size: 40px;
+    font-weight: 800;
+    max-height: 65px;
+    overflow: hidden;
+}
+.description{
+    font-size: 16px;
+    font-weight: 400px;
+    color:  #00000099;
+    max-width: 590px;
+    max-height: 37px;
+    overflow: hidden;
+}
+.price{
+    font-size: 32px;
+    font-weight: 700;
+}
+.select-color{
+    font-size: 16px;
+    color: #00000099;
+    font-weight: 400;
+}
+.colors{
+    width: 143px;
+    height: 37px;
+}
+.choose-size{
+    font-size: 16px;
+    color: #00000099;
+    font-weight: 400;
+}
+.sizes{
+    display: flex;
+    gap: 10px;
+}
+.white{
+    background-color: #F0F0F0;
+    color: #00000099;
+    border-radius: 62px;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s ease-out;
+}
+.white:hover{
+    background-color: black;
+    color: white;
+}
+.black{
+    background-color: black;
+    color: white;
+    border-radius: 62px;
+    padding: 12px 24px;
+    font-size: 16px;
+}
+.addto{
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+.add-to-card{
+    width: 400px;
+    padding: 16px 54px;
+    border-radius: 62px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.counter{
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-radius: 62px;
+    width: 170px;
+    color: black;
+    background-color: #F0F0F0;
+    align-items: center;
+    font-size: 25px; 
+}
+.counter span{
+    cursor: pointer;
+}
+.number{
+    font-size: 16px;
+}
+.custom-toast .p-toast-message {
+  font-size: 1rem; 
+  padding: 1rem 1.5rem; 
+}
+
+.custom-toast .p-toast-message-icon {
+  margin-right: 0.9rem; }
+
+@media screen and (max-width: 640px) {
+    .item-container{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px 20px 0px 20px;
+    gap: 40px;
+    max-height: none;
+}
+.item-img{
+    max-width: 358px;
+    max-height: 290px;
+}
+.item-details{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    gap: 20px;
+    overflow: visible;
+}
+.item-details h2{
+    font-size: 24px;
+    font-weight: 700;
+    max-height: 56px;
+    max-height: none;          
+    overflow: visible;  
+}
+.price{
+    font-size: 24px;
+    font-weight: 700;
+}
+.description{
+    font-size: 14px;
+    max-height: none;          
+    overflow: visible; 
+}
+.select-color{
+    font-size: 14px;
+}
+.choose-size{
+    font-size: 14px;
+}
+.sizes{
+    gap: 5px;
+}
+.white{
+    padding: 10px 20px;
+    font-size: 14px;
+}
+.black{
+    padding: 10px 20px;
+    font-size: 14px;
+}
+.counter{
+    padding: 12px 16px;
+    color: black;
+    font-size: 22px; 
+}
+.add-to-card{
+    width: 236px;
+    padding: 16px 54px;
+    font-size: 14px;
+}
+.addto{
+    display: flex;
+    gap: 10px;
+}
+}

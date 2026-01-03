@@ -1,0 +1,165 @@
+/* ===== NAVBAR ===== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 50px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.nav h2 {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* ===== LINKS ===== */
+.links {
+  display: flex;
+  gap: 20px;
+  font-size: 17px;
+}
+
+.shopicon {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+/* ===== SEARCH ===== */
+.search {
+  flex: 1;
+  max-width: 520px;
+  height: 48px;
+  border-radius: 62px;
+  padding: 12px 16px;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+/* ===== ICONS ===== */
+.navicons {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.menu,
+.searchbar {
+  display: none;
+  cursor: pointer;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 640px) {
+  .nav {
+    padding: 14px 12px;
+  }
+
+  .menu,
+  .searchbar {
+    display: block;
+  }
+
+  .links,
+  .search {
+    display: none;
+  }
+
+  .nav h2 {
+    font-size: 24px;
+    margin: 0 auto;
+  }
+}
+
+/* ===== MOBILE MENU DRAWER ===== */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 75%;
+  height: 100vh;
+  background: #fff;
+  z-index: 200;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: left 0.35s ease;
+  box-shadow: 4px 0 30px rgba(0,0,0,0.1);
+}
+
+.mobile-menu.open {
+  left: 0;
+}
+
+.mobile-menu a {
+  font-size: 18px;
+  text-decoration: none;
+  color: #000;
+}
+
+.mobile-menu .close {
+  align-self: flex-end;
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===== MOBILE SEARCH POPUP ===== */
+.mobile-search {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+  z-index: 300;
+}
+
+.mobile-search.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.search-box {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  width: 90%;
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.search-box button {
+  border: none;
+  background: #000;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+}

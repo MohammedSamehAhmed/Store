@@ -1,0 +1,76 @@
+/* ===== Breadcrumb ===== */
+.head {
+  margin-left: 140px;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.head p {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.head span {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.head img {
+  height: 9.5px;
+  width: 11.5px;
+}
+
+/* ===== Container ===== */
+.products-container {
+  max-width: 925px;
+  margin: 30px auto 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.products-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+
+
+/* ===== Skeleton Grid ===== */
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 320px));
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.skeleton-card {
+  background: #f4f4f4;
+  border-radius: 20px;
+  padding: 1rem;
+  min-height: 380px;
+}
+
+/* ===== Pagination ===== */
+.products-paginator {
+  margin-top: 30px;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 640px) {
+  .head {
+    margin-left: 10px;
+  }
+
+  .products-title {
+    font-size: 24px;
+  }
+
+  .products-container {
+    margin: 20px auto 40px;
+  }
+}
